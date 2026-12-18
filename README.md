@@ -6,6 +6,7 @@
 
 - 🔭 **Currently building:** a personal learning archive that combines math, dev, and design  
 - 🌱 **Learning:** full-stack development, PHP, Kotlin, Java Enterprise Edition, algorithms, UI/UX design, and creative coding
+- 🤖 **Exploring:** AI and its potential to double human productivity, while keeping human creativity at the center
 - 👯 **Open to collaborate on:** beginner-friendly, creative or educational projects  
 - 🤝 **Looking for guidance in:** building real-world tools and improving code structure  
 - ⚡ **Fun fact:** I treat math like art and often talk to myself in code 😅
